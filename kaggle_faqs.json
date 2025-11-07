@@ -1,0 +1,52 @@
+{
+  "faqs": [
+    {
+      "question": "@105836 It's working OK from here, Miriam. Does this link help https://t.co/0m2mpH15eh ? ^MM",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@VirginTrains I still haven't heard &amp; the number I'm directed to by phone is a dead end &amp; the live chat doesn't work. Can someone call me?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105837 We can help. Which version of iOS are you on? You can find that in Settings &gt; General &gt; About. Reply in DM. https://t.co/GDrqU22YpT",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@AppleSupport hi #apple, I\u2019ve a concern about the latest ios is too slow on #iphone6 and i am not happy with it. Any solution please?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105840 Hi there! What device is this happening on? If you could also let us know the Android and Spotify versions you're using, that'd be great /AY",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@SpotifyCares Thanks! Version 8.4.22.857 armv7 on anker bluetooth speaker on Samsung Galaxy Tab A (2016) Model SM-T280 Does distance from speaker matter?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105840 Thanks. The distance could possibly affect playback. Does logging out &gt; restarting your device &gt; logging back in make a difference? /AY",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105842 We're sorry your flight has been delayed, Beatner. Are you travelling on the BA8733? If so, the updated departure time we have is 15:30. 1/2",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    }
+  ]
+}

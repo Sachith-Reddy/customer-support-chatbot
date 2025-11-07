@@ -1,0 +1,192 @@
+{
+  "faqs": [
+    {
+      "question": "What are your business hours?",
+      "answer": "We're available Monday-Friday 9AM-6PM EST, and Saturday 10AM-4PM EST. We're closed on Sundays and major holidays.",
+      "category": "general",
+      "keywords": [
+        "hours",
+        "time",
+        "open",
+        "available",
+        "schedule"
+      ]
+    },
+    {
+      "question": "How do I track my order?",
+      "answer": "You can track your order using the tracking link sent to your email, or log into your account and view order status under 'My Orders'. You'll need your order number.",
+      "category": "orders",
+      "keywords": [
+        "track",
+        "order",
+        "shipping",
+        "status",
+        "where is"
+      ]
+    },
+    {
+      "question": "What is your refund policy?",
+      "answer": "We offer full refunds within 30 days of purchase for unused items in original packaging. Contact support with your order number to initiate a refund. Refunds are processed within 5-7 business days.",
+      "category": "refunds",
+      "keywords": [
+        "refund",
+        "return",
+        "money back",
+        "cancel"
+      ]
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Click 'Forgot Password' on the login page, enter your email, and follow the reset link sent to you. The link expires in 24 hours. If you don't receive it, check your spam folder.",
+      "category": "account",
+      "keywords": [
+        "password",
+        "reset",
+        "login",
+        "forgot",
+        "access"
+      ]
+    },
+    {
+      "question": "Do you offer international shipping?",
+      "answer": "Yes! We ship to over 50 countries worldwide. International shipping costs $15-$45 depending on location. Delivery takes 7-14 business days. Customs fees may apply.",
+      "category": "shipping",
+      "keywords": [
+        "international",
+        "shipping",
+        "worldwide",
+        "countries"
+      ]
+    },
+    {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach us via email at support@example.com, call us at 1-800-SUPPORT (Mon-Fri 9AM-6PM EST), or use this live chat. We typically respond within 2 hours during business hours.",
+      "category": "general",
+      "keywords": [
+        "contact",
+        "support",
+        "help",
+        "reach",
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "question": "Can I change my order after placing it?",
+      "answer": "You can modify your order within 1 hour of placing it by contacting support immediately with your order number. After processing begins, changes cannot be made.",
+      "category": "orders",
+      "keywords": [
+        "change",
+        "modify",
+        "edit",
+        "update",
+        "order"
+      ]
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and bank transfers for orders over $500.",
+      "category": "billing",
+      "keywords": [
+        "payment",
+        "pay",
+        "credit card",
+        "paypal",
+        "methods"
+      ]
+    },
+    {
+      "question": "How long does shipping take?",
+      "answer": "Standard shipping: 5-7 business days. Express shipping: 2-3 business days. Overnight: 1 business day. International: 7-14 business days. Free shipping on orders over $50.",
+      "category": "shipping",
+      "keywords": [
+        "shipping",
+        "delivery",
+        "how long",
+        "time",
+        "days"
+      ]
+    },
+    {
+      "question": "What is your warranty policy?",
+      "answer": "All products come with a 1-year manufacturer warranty covering defects. Extended warranties available for purchase. Contact support with your order number for warranty claims.",
+      "category": "general",
+      "keywords": [
+        "warranty",
+        "guarantee",
+        "defect",
+        "broken"
+      ]
+    },
+    {
+      "question": "Can I cancel my order?",
+      "answer": "You can cancel within 1 hour of placing your order for a full refund. After that, if the order hasn't shipped, we can still cancel it. Once shipped, you'll need to return it per our return policy.",
+      "category": "orders",
+      "keywords": [
+        "cancel",
+        "stop",
+        "don't want"
+      ]
+    },
+    {
+      "question": "Do you have a loyalty program?",
+      "answer": "Yes! Join our rewards program to earn 1 point per dollar spent. 100 points = $5 off. Members get early access to sales, free shipping, and birthday discounts.",
+      "category": "general",
+      "keywords": [
+        "loyalty",
+        "rewards",
+        "points",
+        "program",
+        "member"
+      ]
+    },
+    {
+      "question": "@105836 It's working OK from here, Miriam. Does this link help https://t.co/0m2mpH15eh ? ^MM",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@VirginTrains I still haven't heard &amp; the number I'm directed to by phone is a dead end &amp; the live chat doesn't work. Can someone call me?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105837 We can help. Which version of iOS are you on? You can find that in Settings &gt; General &gt; About. Reply in DM. https://t.co/GDrqU22YpT",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@AppleSupport hi #apple, I\u2019ve a concern about the latest ios is too slow on #iphone6 and i am not happy with it. Any solution please?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105840 Hi there! What device is this happening on? If you could also let us know the Android and Spotify versions you're using, that'd be great /AY",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@SpotifyCares Thanks! Version 8.4.22.857 armv7 on anker bluetooth speaker on Samsung Galaxy Tab A (2016) Model SM-T280 Does distance from speaker matter?",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105840 Thanks. The distance could possibly affect playback. Does logging out &gt; restarting your device &gt; logging back in make a difference? /AY",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    },
+    {
+      "question": "@105842 We're sorry your flight has been delayed, Beatner. Are you travelling on the BA8733? If so, the updated departure time we have is 15:30. 1/2",
+      "answer": "Please contact support for assistance with this inquiry.",
+      "category": "general",
+      "source": "kaggle_dataset"
+    }
+  ]
+}
